@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.39%",
     "time": 1783,
-    "timeDay": 2229,
+    "timeDay": 2320,
     "timeWeek": 1956,
     "timeMonth": 2032,
-    "timeYear": 1769,
+    "timeYear": 1768,
     "dailyMinutesDown": {
       "2026-06-24": 251,
       "2026-06-25": 266,
@@ -75,10 +75,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.57%",
     "time": 1304,
-    "timeDay": 1170,
+    "timeDay": 1102,
     "timeWeek": 1173,
     "timeMonth": 1102,
-    "timeYear": 1294,
+    "timeYear": 1293,
     "dailyMinutesDown": {
       "2026-06-06": 569,
       "2026-06-07": 361,
@@ -139,14 +139,14 @@
     "url": "$ORACLEVM",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "oracle-vm",
-    "status": "up",
+    "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "77.11%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "85.18%",
     "uptimeMonth": "92.81%",
     "uptimeYear": "98.78%",
     "time": 118,
-    "timeDay": 137,
+    "timeDay": 151,
     "timeWeek": 115,
     "timeMonth": 114,
     "timeYear": 119,
@@ -162,7 +162,8 @@
       "2026-12-11": 68,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
-      "2026-12-08": 203
+      "2026-12-08": 203,
+      "2026-12-17": 0
     }
   }
 ]
