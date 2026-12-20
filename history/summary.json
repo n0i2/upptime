@@ -14,7 +14,7 @@
     "timeDay": 1680,
     "timeWeek": 2212,
     "timeMonth": 2072,
-    "timeYear": 1768,
+    "timeYear": 1766,
     "dailyMinutesDown": {
       "2026-06-24": 251,
       "2026-06-25": 266,
@@ -68,16 +68,16 @@
     "url": "https://n0i2.eu",
     "icon": "https://icons.duckduckgo.com/ip3/n0i2.eu.ico",
     "slug": "n0i2-eu",
-    "status": "down",
-    "uptime": "99.49%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "97.42%",
-    "uptimeMonth": "99.41%",
-    "uptimeYear": "98.55%",
-    "time": 1306,
-    "timeDay": 1422,
-    "timeWeek": 1251,
-    "timeMonth": 1136,
+    "status": "up",
+    "uptime": "99.48%",
+    "uptimeDay": "88.55%",
+    "uptimeWeek": "95.79%",
+    "uptimeMonth": "99.03%",
+    "uptimeYear": "98.52%",
+    "time": 1305,
+    "timeDay": 1254,
+    "timeWeek": 1230,
+    "timeMonth": 1134,
     "timeYear": 1294,
     "dailyMinutesDown": {
       "2026-06-06": 416,
@@ -133,7 +133,8 @@
       "2026-10-06": 207,
       "2026-10-11": 279,
       "2026-12-18": 259,
-      "2026-12-19": 0
+      "2026-12-20": 84,
+      "2026-12-19": 81
     }
   },
   {
