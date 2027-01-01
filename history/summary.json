@@ -68,19 +68,19 @@
     "url": "https://n0i2.eu",
     "icon": "https://icons.duckduckgo.com/ip3/n0i2.eu.ico",
     "slug": "n0i2-eu",
-    "status": "up",
-    "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "91.19%",
+    "status": "down",
+    "uptime": "99.38%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "92.27%",
     "uptimeMonth": "94.38%",
-    "uptimeYear": "98.19%",
+    "uptimeYear": "98.20%",
     "time": 1293,
     "timeDay": 756,
-    "timeWeek": 1093,
+    "timeWeek": 1007,
     "timeMonth": 1124,
-    "timeYear": 1283,
+    "timeYear": 1281,
     "dailyMinutesDown": {
-      "2026-06-06": 130,
+      "2026-06-06": 80,
       "2026-06-07": 361,
       "2026-06-08": 220,
       "2026-06-09": 155,
@@ -139,7 +139,8 @@
       "2026-12-22": 220,
       "2026-12-25": 370,
       "2026-12-26": 363,
-      "2026-12-27": 415
+      "2026-12-27": 415,
+      "2027-01-01": 0
     }
   },
   {
